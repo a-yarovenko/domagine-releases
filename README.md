@@ -1,2 +1,2 @@
 # domagine-releases
-Готові версії Domagine для Windows
+Ready-to-install Domagine releases for Windows
